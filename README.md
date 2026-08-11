@@ -33,3 +33,14 @@ Haz un merge de la rama "development" a la rama "main".
 Si no hay conflictos, los cambios realizados en la rama "development" se incorporarán a la rama "main".
 Hax un push de los cambios al repositorio en GitHub.
 La rama principal de nuestro repositorio puede ser "main" o "master" según la hayamos nombrado.
+
+Capturas de pantalla que hice durante el proceso:
+
+(./capturas/Captura1.PNG)
+(./capturas/Captura2.PNG)
+(./capturas/Captura3.PNG)
+(./capturas/Captura4.PNG)
+(./capturas/Captura5.PNG)
+(./capturas/Captura6.PNG)
+(./capturas/Captura7.PNG)
+
