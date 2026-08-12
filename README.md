@@ -36,11 +36,11 @@ La rama principal de nuestro repositorio puede ser "main" o "master" según la h
 
 Capturas de pantalla que hice durante el proceso:
 
-(./capturas/Captura1.PNG)
-(./capturas/Captura2.PNG)
-(./capturas/Captura3.PNG)
-(./capturas/Captura4.PNG)
-(./capturas/Captura5.PNG)
-(./capturas/Captura6.PNG)
-(./capturas/Captura7.PNG)
+![captura 1](./capturas/Captura1.PNG)
+![captura 2](./capturas/Captura2.PNG)
+![captura 3](./capturas/Captura3.PNG)
+![captura 4](./capturas/Captura4.PNG)
+![captura 5](./capturas/Captura5.PNG)
+![captura 6](./capturas/Captura6.PNG)
+![captura 7](./capturas/Captura7.PNG)
 
